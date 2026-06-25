@@ -1,0 +1,22 @@
+# Data Engineering & Manipulation
+pandas
+numpy
+scipy
+
+# Machine Learning Models & Evaluation
+scikit-learn
+#xgboost
+joblib
+#lightgbm
+imbalanced-learn
+
+# Visualization & Notebook Prototyping
+matplotlib
+seaborn
+#ipykernel
+
+# Web Server API & AWS Deployment
+fastapi
+uvicorn
+pydantic
+streamlit
